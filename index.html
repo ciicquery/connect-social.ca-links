@@ -5,192 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c0f13">
   <meta name="description" content="Find Connect International Immigration and Jaspreet Kaur on social media, visit our website or contact our Mississauga office.">
-  <title>Connect International Immigration | Social Links</title>
+  <title>Connect International Immigration | Appointments &amp; Social Links</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-  <style>
-    :root {
-      color-scheme: dark;
-      --ink: #fff4df;
-      --muted: #cec1ad;
-      --bronze: #e3bf77;
-      --gold: #cba350;
-      --line: #665033;
-      --surface: #171719;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: #0c0f13;
-      color: var(--ink);
-      font: 400 1rem/1.6 Poppins, system-ui, sans-serif;
-    }
-    .background {
-      position: fixed;
-      inset: 0;
-      overflow: hidden;
-      pointer-events: none;
-      background: radial-gradient(ellipse at 50% 0, #2a2116, #0c0f13 68%);
-    }
-    .light-trail {
-      position: absolute;
-      display: block;
-      width: clamp(45rem, 105vw, 108rem);
-      aspect-ratio: 1.85;
-      border-radius: 50%;
-      border: 1px solid transparent;
-      border-bottom-color: #e6b968b8;
-      box-shadow: 0 10px 20px -16px #ffc377;
-      transform: rotate(var(--tilt, -25deg));
-      animation: light-drift var(--duration, 16s) ease-in-out infinite;
-    }
-    .light-trail::after {
-      content: "";
-      position: absolute;
-      inset: .9rem -1.6rem;
-      border-radius: inherit;
-      border-bottom: 1px solid #cba35055;
-      box-shadow: 0 30px 70px -32px #c98d3a88;
-    }
-    .light-trail:first-child { top: -25%; left: -22%; }
-    .light-trail:last-child {
-      right: -35%;
-      bottom: -11%;
-      --tilt: 145deg;
-      --duration: 21s;
-      animation-delay: -7s;
-    }
-    @keyframes light-drift {
-      0%, 100% { transform: translate3d(-4%, 0, 0) rotate(var(--tilt, -25deg)); opacity: .56; }
-      50% { transform: translate3d(8%, 16%, 0) rotate(calc(var(--tilt, -25deg) + 16deg)); opacity: 1; }
-    }
-    .wrap {
-      position: relative;
-      width: min(100% - 2rem, 36rem);
-      margin-inline: auto;
-      padding-block: clamp(2.25rem, 7vw, 4rem) 2rem;
-    }
-    .hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      justify-items: center;
-      text-align: center;
-      margin-bottom: 1.65rem;
-      animation: arrive .55s ease-out both;
-    }
-    .logo { display: block; width: clamp(10.5rem, 38vw, 14rem); height: auto; }
-    h1 {
-      margin: 1.25rem 0 .4rem;
-      font: 400 clamp(2.25rem, 7.8vw, 3.65rem)/1.05 Georgia, serif;
-      letter-spacing: -.05em;
-    }
-    h1 span { color: var(--bronze); }
-    .hero p { margin: 0; max-width: 35ch; color: var(--muted); font-size: .9rem; }
-    .hero .tagline {
-      margin-top: .65rem;
-      color: var(--bronze);
-      font: italic 1.15rem/1.35 Georgia, serif;
-    }
-    @media (min-width: 48rem) {
-      .hero .intro-copy { max-width: none; white-space: nowrap; }
-    }
-    .hero .credentials {
-      margin-top: .75rem;
-      max-width: 100%;
-      color: var(--bronze);
-      font-size: .8rem;
-      font-weight: 600;
-      text-wrap: balance;
-    }
-
-    .website, .social-link {
-      display: grid;
-      grid-template-columns: auto minmax(0, 1fr) auto;
-      align-items: center;
-      gap: .8rem;
-      padding: .75rem .9rem;
-      color: inherit;
-      text-decoration: none;
-      border: 1px solid var(--line);
-      border-radius: .85rem;
-      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
-    }
-    .website {
-      background: linear-gradient(105deg, #f1d59d, #fff0cb 56%, #efd8a5);
-      border-color: #cba350;
-      color: #211b13;
-    }
-    .website .icon-tile { background: #fff8e7; color: #825c26; }
-    .website .detail { color: #524027; }
-    .website .outbound { color: #6a4c1f; }
-    .directory { margin-top: 1.35rem; }
-    .section-title {
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-      margin: 0 0 .65rem;
-      color: var(--bronze);
-      font-size: clamp(1.1rem, 4vw, 1.35rem);
-      font-weight: 700;
-      letter-spacing: .13em;
-      text-transform: uppercase;
-    }
-    .section-title::before, .section-title::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, #745633);
-    }
-    .section-title::after { transform: scaleX(-1); }
-    .social-grid { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
-    .social-link { background: var(--surface); box-shadow: 0 .25rem .8rem #0004; }
-    .icon-tile {
-      display: grid;
-      place-items: center;
-      width: 2.6rem;
-      height: 2.6rem;
-      border-radius: .65rem;
-    }
-    .whatsapp { background: #25d366; color: #10291b; }
-    .instagram { background: radial-gradient(circle at 27% 100%, #ffdc80, #f77737 30%, #e1306c 52%, #833ab4 78%, #405de6); color: white; }
-    .facebook { background: #0866ff; color: white; }
-    .tiktok { background: #010101; color: #fff; }
-    .tiktok .icon { filter: drop-shadow(-1px -1px #25f4ee) drop-shadow(1px 1px #fe2c55); }
-    .youtube { background: #ff0033; color: white; }
-    .icon { width: 1.35rem; height: 1.35rem; fill: currentColor; }
-    .outbound { width: 1rem; height: 1rem; color: var(--bronze); }
-    .label, .detail { display: block; overflow-wrap: anywhere; }
-    .label { font-weight: 600; line-height: 1.4; }
-    .detail { color: var(--muted); font-size: .8rem; margin-top: .15rem; }
-    @keyframes arrive {
-      from { opacity: 0; transform: translateY(.5rem); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    @media (hover: hover) {
-      .website:hover, .social-link:hover { transform: translateY(-2px); }
-      .website:hover, .social-link:hover { border-color: var(--gold); box-shadow: 0 .35rem 1rem #0008; }
-    }
-    a:focus-visible { outline: 2px solid var(--bronze); outline-offset: 3px; }
-    footer {
-      margin-top: 1.65rem;
-      padding: clamp(1rem, 5vw, 1.5rem);
-      border: 1px solid #cba35075;
-      border-radius: 1rem;
-      background: #171511;
-      color: #fff2cb;
-    }
-    footer h2 { margin: 0; font: 400 1.6rem/1.2 Georgia, serif; }
-    .contact { display: grid; gap: .1rem; margin: .75rem 0 0; font-size: .875rem; }
-    .contact div { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); align-items: baseline; }
-    .contact dt { color: #e1bc76; font-weight: 600; }
-    .contact dd { margin: 0; min-width: 0; }
-    .contact a { display: block; padding-block: .42rem; color: inherit; overflow-wrap: anywhere; text-underline-offset: .16em; }
-    footer a:focus-visible { outline-color: #e1bc76; }
-    @media (prefers-reduced-motion: reduce) {
-      .hero, .light-trail { animation: none; }
-      .website, .social-link { transition: none; transform: none !important; }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -225,7 +43,7 @@
   </div>
   <main class="wrap">
     <header class="hero">
-      <img class="logo" src="connect-logo.png" width="880" height="338" alt="Connect International Immigration">
+      <img class="logo" src="assets/logo.png" width="880" height="338" alt="Connect International Immigration">
       <p class="tagline">We help you Emigrate!</p>
       <h1>Let’s stay <span>connected.</span></h1>
       <p class="intro-copy">Follow Connect International Immigration and Jaspreet Kaur for Canadian immigration updates.</p>
@@ -237,6 +55,50 @@
       <span><span class="label">Visit our website</span><span class="detail">Explore immigration services and consultations</span></span>
       <svg class="outbound" aria-hidden="true"><use href="#icon-arrow"/></svg>
     </a>
+
+    <details id="booking">
+      <summary>
+        <span class="icon-tile"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v16H3ZM3 10h18M7 2v6m10-6v6M8 15l3 3 5-5"/></svg></span>
+        <span><span class="label">Book an appointment</span><span class="detail">Choose from five appointment types</span></span>
+        <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </summary>
+      <div class="choices">
+        <p>Select an option to choose a time on Calendly.</p>
+        <a class="social-link" href="https://calendly.com/jkaur-connect/in-person-consultation?background_color=0b0f15&amp;text_color=f2f4f8&amp;primary_color=dbb055&amp;month=2026-12" target="_blank" rel="noopener">
+          <span class="icon-tile"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10Q20 15 12 22Q4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg></span>
+          <span><span class="label">In-person consultation</span>
+          <span class="detail">Jaspreet Kaur<br><b>RCIC</b></span></span>
+          <svg class="outbound" aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+        <a class="social-link" href="https://calendly.com/jkaur-connect/30min?background_color=0b0f15&amp;text_color=f2f4f8&amp;primary_color=dbb055&amp;month=2026-12" target="_blank" rel="noopener">
+          <span class="icon-tile"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4l4-2 4 6-3 3q2 4 5 5l3-3 6 4-2 4C11 23 1 13 3 4Z"/></svg></span>
+          <span><span class="label">Phone consultation <small>30 min</small></span>
+          <span class="detail">Get clear answers and plan your next steps.</span></span>
+          <svg class="outbound" aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+        <a class="social-link" href="https://calendly.com/jkaur-connect/new-meeting-1?background_color=0b0f15&amp;text_color=f2f4f8&amp;primary_color=dbb055&amp;month=2026-12" target="_blank" rel="noopener">
+          <span class="icon-tile"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13a9 9 0 1 1-18 0 9 9 0 1 1 18 0M10 1h4M12 4V1M12 8v5l4 2"/></svg></span>
+          <span><span class="label">Priority consultation <small>15 min</small></span>
+          <span class="detail">Same-day help with PFL, ADR or ban concerns.</span></span>
+          <svg class="outbound" aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+        <a class="social-link" href="https://calendly.com/jkaur-connect/start-application-no-consultation?background_color=0b0f15&amp;text_color=f2f4f8&amp;primary_color=dbb055&amp;month=2026-12" target="_blank" rel="noopener">
+          <span class="icon-tile"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5ZM14 2v6h5M9 15h6m-3-3v6"/></svg></span>
+          <span><span class="label">Start application <small>30 min</small></span>
+          <span class="detail">Best for new clients. We’ll credit the appointment fee toward your file.</span></span>
+          <svg class="outbound" aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+        <a class="social-link" href="https://calendly.com/jkaur-connect/teams-meeting-consultation?background_color=0b0f15&amp;text_color=f2f4f8&amp;primary_color=dbb055&amp;month=2026-12" target="_blank" rel="noopener">
+          <span class="icon-tile"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h13v14H2ZM15 10l7-4v12l-7-4"/></svg></span>
+          <span><span class="label">Teams consultation <small>30 min</small></span>
+          <span class="detail">Review your case face to face on Microsoft Teams.</span></span>
+          <svg class="outbound" aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+        <div class="help">Questions about booking?
+          <a href="mailto:info@connectinternational.ca?subject=Appointment%20inquiry"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10L22 2l-8 20-3-9ZM11 13L22 2"/></svg> Send email</a>
+        </div>
+      </div>
+    </details>
 
     <nav class="directory" aria-labelledby="social-heading">
       <h2 class="section-title" id="social-heading">Follow us</h2>
@@ -297,3 +159,4 @@
   </main>
 </body>
 </html>
+
